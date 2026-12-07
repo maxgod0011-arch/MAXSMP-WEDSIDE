@@ -1,7 +1,7 @@
 {
   "serverName": "MAX SMP",
-  "serverIp": "MAX-SMP-S3.aternos.me:12318",
-  "bedrockPort": 19132,
+  "serverIp": "maxsmp.fgh.wtf",
+  "bedrockPort": 27054,
   "bedrockPlayersCanJoin": true, 
   "discordLink": "https://discord.gg/GyXQfxzhXG",
   "logoPath": "server-icon.png",
